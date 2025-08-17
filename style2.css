@@ -1,0 +1,34 @@
+.card{
+    width: 400px;
+    padding: 10px;
+    border: 2px solid black;
+    border-radius: 25px;
+    padding: 10px;
+
+
+}
+img{
+    width:100%;
+    border-radius: 25px;
+}
+h2{
+    color: goldenrod;
+}
+span{
+    color: goldenrod;
+}
+#pets{
+    display: flex;
+    justify-content: space-evenly;
+}
+h4{
+    text-align: right;
+    color: cornflowerblue;
+}
+@media(max-width:375px){
+    #pets{
+        flex-wrap: wrap;
+
+    }
+
+}
